@@ -2,7 +2,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=ikramrachid223-beep&label=Profile%20views&color=0e75b6&style=flat)
 
-- 💬 Ask me about **JavaScript, HTML, CSS, R, Python, Git, Linux, VS Code**
+- 💬 Ask me about **JavaScript, HTML, CSS, R, Python,Flask, Git, Linux, VS Code**
 - 📫 How to reach me: **ikramrachid223@gmail.com**
 
 

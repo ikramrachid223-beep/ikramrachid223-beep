@@ -1,4 +1,5 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=1F4E79&height=180&section=header&text=Ikram%20Rachid&fontSize=40&fontColor=ffffff)type=waving&color=9D84B7&height=180&section=header&text=Ikram%20Rachid&fontSize=40&fontColor=ffffff)align="center">Hi there 👋, I'm IKRAM RACHID</h1>
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=D8C3A5&height=180&section=header&text=Ikram%20Rachid&fontSize=40&fontColor=4A3B32)
+align="center">Hi there 👋, I'm IKRAM RACHID</h1>
 <h3 align="center">Computer Science Student | Web Development & Cybersecurity</h3>
 
 ![Profile views](https://komarev.com/ghpvc/?username=ikramrachid223-beep&label=Profile%20views&color=0e75b6&style=flat)

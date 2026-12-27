@@ -2,7 +2,11 @@
 align="center">Hi there 👋, I'm IKRAM RACHID</h1>
 <h3 align="center">Computer Science Student | Web Development & Cybersecurity</h3>
 <p align="center">
-  <img src="LIEN_DYAL_GIF" width="300" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=C19A6B&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Web+Developer;Cybersecurity+Enthusiast" alt="Computer Science Student, Web Developer, Cybersecurity Enthusiast" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ikramrachid223-beep&label=Profile%20views&color=C19A6B&style=flat" alt="Profile views" />
 </p>
 
 ![Profile views](https://komarev.com/ghpvc/?username=ikramrachid223-beep&label=Profile%20views&color=0e75b6&style=flat)

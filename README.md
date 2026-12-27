@@ -22,3 +22,8 @@
 </p>
 
 ## 🚀 Featured project
+**[CYBERNEX](https://github.com/ikramrachid223-beep/CYBERNEX)**: a cybersecurity awareness website that helps users stay safe online.
+
+## 📫 Contact me
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ikramrachid223@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ikramrachid)

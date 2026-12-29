@@ -12,7 +12,7 @@
 </p>
 
 ## 🙋‍♀️ About me
-- 🎓 Computer Science student based in Marrakesh, Morocco
+- 🎓 Computer Science student based in EST KALLA DES SRAGHNA, Morocco
 - 🔐 Interested in cybersecurity and safe web practices
 - 💻 I build websites with HTML, CSS and JavaScript
 

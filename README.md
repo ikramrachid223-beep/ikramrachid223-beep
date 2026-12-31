@@ -36,15 +36,11 @@
 
 ---
 
-<h2 align="center">📊 My GitHub Year</h2>
+<h2 align="center"><h2 align="center">📊 GitHub Metrics</h2>
 
 <p align="center">
-  <a href="https://git-wrapped.com/2026/ikramrachid223-beep">
-    <img src="https://git-wrapped.com/api/github/wrapped-card?username=ikramrachid223-beep&theme=0" alt="My GitHub Wrapped" width="600" />
-  </a>
+  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 </p>
-
----
 
 <h2 align="center">📫 Contact me</h2>
 

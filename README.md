@@ -23,9 +23,13 @@
 </p>
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ikramrachid223-beep&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ikramrachid223-beep&show_icons=true&theme=tokyonight" height="180" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ikramrachid223-beep&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikramrachid223-beep&layout=compact&theme=tokyonight" height="180" />
+</p>
 ## 🚀 Featured project
 **[CYBERNEX](https://github.com/ikramrachid223-beep/CYBERNEX)**: a cybersecurity awareness website that helps users stay safe online.
 

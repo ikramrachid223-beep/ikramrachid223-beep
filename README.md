@@ -24,7 +24,12 @@
 
 ## 🚀 Featured project
 **[CYBERNEX](https://github.com/ikramrachid223-beep/CYBERNEX)**: a cybersecurity awareness website that helps users stay safe online.
-
+## 📊 My GitHub Year
+<p align="center">
+  <a href="https://git-wrapped.com/2026/ikramrachid223-beep">
+    <img src="https://git-wrapped.com/api/github/wrapped-card?username=ikramrachid223-beep&theme=0" alt="My GitHub Wrapped" width="100%" />
+  </a>
+</p>
 ## 📫 Contact me
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ikramrachid223@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ikramrachid)

@@ -21,15 +21,7 @@
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,python,flask,r,git,linux,vscode" alt="HTML, CSS, JavaScript, Python, Flask, R, Git, Linux, VS Code" />
 </p>
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ikramrachid223-beep&show_icons=true&theme=tokyonight" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikramrachid223-beep&layout=compact&theme=tokyonight" height="180" />
-</p>
 ## 🚀 Featured project
 **[CYBERNEX](https://github.com/ikramrachid223-beep/CYBERNEX)**: a cybersecurity awareness website that helps users stay safe online.
 

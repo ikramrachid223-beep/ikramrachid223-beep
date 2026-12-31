@@ -34,13 +34,6 @@
   A cybersecurity awareness website that helps users stay safe online.
 </p>
 
----
-
-<h2 align="center"><h2 align="center">📊 GitHub Metrics</h2>
-
-<p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
-</p>
 
 <h2 align="center">📫 Contact me</h2>
 
